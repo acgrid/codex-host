@@ -11,7 +11,7 @@
 
 | 用途 | 演示图 |
 | --- | --- |
-| Antigravity 会话中的 `update_steps` 步骤显示 | [修复前](antigravity-steps/before.png) · [修复后](antigravity-steps/after.png) · [窄屏深色模式](antigravity-steps/after-mobile.png) |
+| [上游 PR #2980](https://github.com/BytePioneer-AI/codex-host/pull/2980) · Antigravity 会话中的 `update_steps` 步骤显示 | [修复前](antigravity-steps/before.png) · [修复后](antigravity-steps/after.png) · [窄屏深色模式](antigravity-steps/after-mobile.png) |
 
 ## 后续维护
 
